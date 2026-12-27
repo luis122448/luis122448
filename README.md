@@ -88,18 +88,21 @@ Homelab de DevOps y seguridad que opero en producción (este mismo portafolio co
 - Autenticación y autorización con roles y permisos.
 </td>
 <td width="50%" valign="top">
-<h3 align="center">Pro Learn Tracker · Capacitación</h3>
-<p align="center"><a href="https://platform-training.bbg.pe"><img src="./project/pro-learn-tracker/7.jpg" width="400" alt="Pro Learn Tracker"></a></p>
+<h3 align="center">Pro Learn Tracker · Academia online con streaming de video</h3>
+<p align="center"><a href="https://platform-training.bbg.pe"><img src="./project/pro-learn-tracker/7.jpg" width="400" alt="Reproductor de video propio de Pro Learn Tracker"></a></p>
 <p align="center"><a href="https://platform-training.bbg.pe"><b>Ver demo en vivo →</b></a></p>
 <p align="center">
 <a href="https://github.com/luis122448/platform-training-angular">Angular</a> ·
-<a href="https://github.com/luis122448/platform-training-springboot">Spring Boot</a> ·
+<a href="https://github.com/luis122448/platform-training-react">Reproductor (React)</a> ·
+<a href="https://github.com/luis122448/platform-training-springboot">API (Spring Boot)</a> ·
+<a href="https://github.com/luis122448/platform-training-server">Medios (FastAPI)</a> ·
 <a href="https://github.com/luis122448/platform-training-bash">Despliegue</a>
 </p>
 
-- Módulos, cursos y clases personalizables por usuario.
-- Seguimiento de asistencia, exámenes y quizzes.
-- Sistema de certificación y verificación.
+- Módulos, cursos y clases en video con progreso real visto, comentarios y exámenes cronometrados.
+- Reproductor propio (React + hls.js) como Web Component: HLS adaptativo, calidad, atajos y reanudación.
+- Servicio de medios en FastAPI: transcodificación a HLS 480p/720p con ffmpeg en un worker con cola.
+- Entrega con nginx secure_link (URLs firmadas que caducan); API Spring Boot con JWT + 2FA.
 </td>
 </tr>
 </table>
