@@ -66,13 +66,14 @@ Homelab de DevOps y seguridad que opero en producción (este mismo portafolio co
 | AWS Certified AI Practitioner | AIF-C01 | [Verificar](https://cp.certmetrics.com/amazon/en/public/verify/credential/66d2a7f527e845068bac7dcb22301fe0) |
 | AWS Certified Cloud Practitioner | CLF-C02 | [Verificar](https://cp.certmetrics.com/amazon/en/public/verify/credential/f092200f492f4d91a09ee4c905e4c8ec) |
 
-## Proyectos anteriores (desarrollo full-stack)
+## Proyectos full-stack (desplegados en mi clúster)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3 align="center">Smart Shell · Facturación online</h3>
-<p align="center"><img src="./project/smart-shell/2.jpg" width="400" alt="Smart Shell"></p>
+<p align="center"><a href="https://smart-shell.bbg.pe"><img src="./project/smart-shell/2.jpg" width="400" alt="Smart Shell"></a></p>
+<p align="center"><a href="https://smart-shell.bbg.pe"><b>Ver demo en vivo →</b></a></p>
 <p align="center">
 <a href="https://github.com/luis122448/smart-shell-angular">Angular</a> ·
 <a href="https://github.com/luis122448/smart-shell-springboot">Spring Boot</a> ·
@@ -88,7 +89,8 @@ Homelab de DevOps y seguridad que opero en producción (este mismo portafolio co
 </td>
 <td width="50%" valign="top">
 <h3 align="center">Pro Learn Tracker · Capacitación</h3>
-<p align="center"><img src="./project/pro-learn-tracker/7.jpg" width="400" alt="Pro Learn Tracker"></p>
+<p align="center"><a href="https://platform-training.bbg.pe"><img src="./project/pro-learn-tracker/7.jpg" width="400" alt="Pro Learn Tracker"></a></p>
+<p align="center"><a href="https://platform-training.bbg.pe"><b>Ver demo en vivo →</b></a></p>
 <p align="center">
 <a href="https://github.com/luis122448/platform-training-angular">Angular</a> ·
 <a href="https://github.com/luis122448/platform-training-springboot">Spring Boot</a> ·
